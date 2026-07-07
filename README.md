@@ -73,9 +73,3 @@ A full-stack **e-commerce platform** — the most advanced project in my portfol
 **Tooling:** Docker · Git · Maven · Gradle · JUnit · Mockito · Testcontainers · Liquibase · Flyway
 
 **Also:** MapStruct · JWT · OAuth2/Keycloak · OpenAPI/Swagger · Thymeleaf · Multithreading · OOP · Design Patterns
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chizhiks&show_icons=true&theme=default&hide_title=true" alt="chizhiks GitHub stats" />
-</p>
