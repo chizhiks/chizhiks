@@ -13,7 +13,6 @@
 
 I'm a Junior Java Developer without commercial experience yet, building backend systems end-to-end through independent projects — from database design to REST API implementation, authentication, and testing. Currently studying Computer Science (AI track) and completed a Java Spring mentoring program at FoxmindEd.
 
-- 🟢 **Actively looking for my first Junior Java Developer role**
 - 🌱 Currently building **[Hansea](#-currently-building-hansea)** — a full e-commerce platform with Redis, Kafka, and event-driven architecture
 - 📚 Always learning — quick to pick up new tools and technologies, and enjoy going deep on how things work under the hood
 - 💬 Ask me about Spring Boot, REST API design, or JWT/OAuth2 authentication
